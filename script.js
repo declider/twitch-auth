@@ -32,5 +32,6 @@ window.onload = () => {
         let token = hash.split("access_token=")[1].split("&",1)[0]
         document.getElementById("access-token").value = token
         document.getElementById("copy").disabled = false
+        document.getElementById("access-token").closest("article").scrollIntoView({ block: "center" })
     } // else if template
 }
